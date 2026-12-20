@@ -1,5 +1,15 @@
 # SALAI-Net
 
+## Our local ancestry research
+
+Navaira Rehman and I worked on this fork of [AI-sandbox/SALAI-Net](https://github.com/AI-sandbox/SALAI-Net). The original authors developed the model. Our public changes concern data preparation and support for the research workflow.
+
+[Team change history](https://github.com/Me-AU/SALAI-Net/commits/dc338b815752cbec48ce821661644ad659e603b7/) · [My contribution](https://github.com/Me-AU/SALAI-Net/commit/24b7bed56b76a18a1b938f7b556a1683bde4dd1f) · [Related local ancestry study](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md#ancestry-research)
+
+I also compared model variants in a separate study. This fork alone does not reproduce that comparison.
+
+## Original project documentation
+
 SALAI-Net is a package for species-agnostic Local Ancestry Inference (or ancestry 
 deconvolution). In other words, you can perform LAI on any species or set of 
 ancestries, given a reference panel of single-ancestry individuals.
